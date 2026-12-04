@@ -43,7 +43,7 @@
     "@graphql-eslint/eslint-plugin": "^5.0.0",
     "@graphql-typed-document-node/core": "^3.2.0",
     "@ianvs/prettier-plugin-sort-imports": "^4.7.0",
-    "@octokit/graphql-schema": "^15.22.0",
+    "@octokit/graphql-schema": "^16.0.0",
     "@octokit/webhooks-definitions": "^3.67.3",
     "@types/node": "^26.0.0",
     "@typescript-eslint/eslint-plugin": "^8.0.0",
