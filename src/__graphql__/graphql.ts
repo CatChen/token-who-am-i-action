@@ -29,6 +29,7 @@ export type BotAppSlugQuery = {
     | { __typename: 'AddedToProjectV2Event'; id: string }
     | { __typename: 'AddedToStackEvent'; id: string }
     | { __typename: 'App'; id: string }
+    | { __typename: 'ArchivedEvent'; id: string }
     | { __typename: 'AssignedEvent'; id: string }
     | { __typename: 'AutoMergeDisabledEvent'; id: string }
     | { __typename: 'AutoMergeEnabledEvent'; id: string }
@@ -316,6 +317,7 @@ export type BotAppSlugQuery = {
     | { __typename: 'Topic'; id: string }
     | { __typename: 'TransferredEvent'; id: string }
     | { __typename: 'Tree'; id: string }
+    | { __typename: 'UnarchivedEvent'; id: string }
     | { __typename: 'UnassignedEvent'; id: string }
     | { __typename: 'UnlabeledEvent'; id: string }
     | { __typename: 'UnlockedEvent'; id: string }
