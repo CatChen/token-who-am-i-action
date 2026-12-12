@@ -41,6 +41,9 @@ export type BotAppSlugQuery = {
         __typename: 'App';
         id: string;
     } | {
+        __typename: 'ArchivedEvent';
+        id: string;
+    } | {
         __typename: 'AssignedEvent';
         id: string;
     } | {
@@ -847,6 +850,9 @@ export type BotAppSlugQuery = {
         id: string;
     } | {
         __typename: 'Tree';
+        id: string;
+    } | {
+        __typename: 'UnarchivedEvent';
         id: string;
     } | {
         __typename: 'UnassignedEvent';
